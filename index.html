@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./stlyle.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header class="header">
+    <div class="header__logo">Task Manager Pro</div>
+
+    <nav class="header__nav">
+      <a href="#" class="header__nav-link">Tasks</a>
+      <a href="#" class="header__nav-link">Completed</a>
+      <a href="#" class="header__nav-link">About</a>
+    </nav>
+  </header>
+
+  <section class="add-task">
+    <h2 class="add-task__title">Add New Task</h2>
+
+    <div class="add-task__form">
+      <input type="text" id="taskTitle" placeholder="Task title" class="add-task__input">
+      
+      <textarea id="taskDescription" placeholder="Task description" class="add-task__textarea"></textarea>
+      
+      <select id="taskPriority" class="add-task__select">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <input type="text" id="taskCategory" placeholder="Category" class="add-task__input">
+
+      <button id="addTaskBtn" class="add-task__btn">Add Task</button>
+      <button id="removeLastBtn" class="add-task__btn remove">Remove Last Task</button>
+    </div>
+  </section>
+
+  <section class="task-list" id="taskList"></section>
+
+  <footer class="footer">
+    <p class="footer__text">© <span id="year"></span> Task Manager Pro</p>
+  </footer>
+
+</div>
+
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
